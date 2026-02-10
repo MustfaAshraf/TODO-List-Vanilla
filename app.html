@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-background">
+        <div class="glass-container">
+            <header class="app-header">
+                <h1>My Focus</h1>
+                <p id="date-display">Monday, February 9</p>
+            </header>
+            <div class="controls">
+                <input type="text" id="search-input" placeholder="Search tasks..." class="search-bar">
+
+                <div class="filter-tabs">
+                    <button class="filter-btn active" onclick="setFilter('all')">All</button>
+                    <button class="filter-btn" onclick="setFilter('notAchieved')">Not-Achieved</button>
+                    <button class="filter-btn" onclick="setFilter('achieved')">Done</button>
+                </div>
+            </div>
+            <div id="todo-list" class="todo-list"></div>
+            <div class="input-area">
+                <input type="text" id="todo-input" placeholder="What needs to be done?">
+                <button class="add-btn" id="add-btn">+</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
